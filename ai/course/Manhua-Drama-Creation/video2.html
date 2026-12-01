@@ -138,6 +138,7 @@ body{
 </style>
 </head>
 <body>
+<script src="../../../dd-video.js" data-subject="ai"></script>
 
 <div class="v-header">
   <span class="no">第 2 节</span>
@@ -149,7 +150,7 @@ body{
 
 <div class="v-stage">
   <video id="player" preload="metadata" playsinline controls autoplay
-         src="../../resources/Manhua-Drama-Creation/video/第二节之剧本生成的方法.mp4"></video>
+         data-ddv="Manhua-Drama-Creation/video/第二节之剧本生成的方法.mp4"></video>
 </div>
 
 <div class="v-controls">
@@ -196,7 +197,7 @@ body{
 
   /* 本节视频分段：顺序即播放顺序 */
   var CLIPS = [
-    { n:'①', title:'剧本生成的方法', file:'../../resources/Manhua-Drama-Creation/video/第二节之剧本生成的方法.mp4' }
+    { n:'①', title:'剧本生成的方法', file:DDVideo.f('Manhua-Drama-Creation/video/第二节之剧本生成的方法.mp4') }
   ];
   var cur = 0;
 
